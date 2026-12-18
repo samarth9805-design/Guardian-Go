@@ -1,0 +1,16 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "current": {
+      ".read": "auth != null",
+      ".write": "auth != null"
+    },
+    "recentAlerts": {
+      ".read": "auth != null",
+      "$alertId": {
+        ".write": "auth != null"
+      }
+    }
+  }
+}

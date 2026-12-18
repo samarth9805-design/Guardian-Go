@@ -1,0 +1,6 @@
+{
+  "name": "GuardianGo | Zoo Child Finder",
+  "description": "GuardianGo safety alert dashboard prototype with live Leaflet map, Web Audio alarm, and Firebase Realtime Database support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
